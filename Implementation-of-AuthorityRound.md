@@ -1,4 +1,4 @@
-![Diagram for authority round Aura](https://swarm-gateways.net/bzz:/0f7a8602140983d25a9ac69349d64790105149d9eefd5bff05637c2bfb79cd01/AuraAuthorityRound.bmp)This may be updated because it is incomplete. 
+![Diagram for authority round Aura](https://swarm-gateways.net/bzz:/0f7a8602140983d25a9ac69349d64790105149d9eefd5bff05637c2bfb79cd01/AuraAuthorityRound.bmp?i=1)This may be updated because it is incomplete. 
 It should provide overal concept what needs to be ported from parity (open ethereum)
 
 
