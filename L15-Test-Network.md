@@ -1,7 +1,7 @@
 This page is to ease the pain of connecting yourself into L15 network.
 
 
-Parity spec:
+Parity spec:<br/>
 `{
   "name": "AuthorityRound",
   "engine": {
@@ -46,7 +46,7 @@ Parity spec:
 }
 `
 
-Parity client spec toml:
+Parity client spec toml:<br/>
 `
 [parity]
 chain = "demo-spec.json"
