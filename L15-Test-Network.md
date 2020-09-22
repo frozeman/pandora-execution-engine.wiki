@@ -80,28 +80,22 @@ This is `genesis.json` for geth that should match block 0 hash
 ```json
 {
   "name": "AuthorityRound",
-
   "config": {
-   
-   
     "aura": {
       "period": 5,
       "authorities": ["0x70ad1a5fba52e27173d23ad87ad97c9bbe249abf", "0xafe443af9d1504de4c2d486356c421c160fdd7b1"]
     }
   },
-
   "params": {
     "gasLimitBoundDivisor": 1024,
     "maximumExtraDataSize": 32,
     "minGasLimit": 5000,
     "networkID": 8995
   },
-
   "seal": {
     "step": "0x",
     "signature": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
   },
-
   "difficulty": "0x20000",
   "coinbase": "0x0000000000000000000000000000000000000000",
   "timestamp": "0x00",
