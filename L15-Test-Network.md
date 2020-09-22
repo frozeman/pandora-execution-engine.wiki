@@ -1,8 +1,9 @@
 This page is to ease the pain of connecting yourself into L15 network.
 
 
-Parity spec:<br/>
-`{
+Parity spec:
+```js
+{
   "name": "AuthorityRound",
   "engine": {
     "authorityRound": {
@@ -44,10 +45,10 @@ Parity spec:<br/>
     "0x0000000000000000000000000000000000000004": { "balance": "1", "builtin": { "name": "identity", "pricing": { "linear": { "base": 15, "word": 3 } } } }
   }
 }
-`
+```
 
-Parity client spec toml:<br/>
-`
+Parity client spec toml:
+```js
 [parity]
 chain = "demo-spec.json"
 base_path = "./client"
@@ -63,4 +64,4 @@ port = 8540
 apis = ["web3", "eth", "net", "personal", "parity", "parity_set", "traces", "rpc", "parity_accounts"]
 [websockets]
 port = 8450
-`
+```
