@@ -48,7 +48,7 @@ Parity spec:
 ```
 
 Parity client spec toml:
-```json
+```toml
 [parity]
 chain = "demo-spec.json"
 base_path = "./client"
