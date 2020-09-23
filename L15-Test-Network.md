@@ -81,6 +81,7 @@ This is `genesis.json` for geth that should match block 0 hash
 {
   "name": "AuthorityRound",
   "config": {
+    "chainId": 8995,
     "aura": {
       "period": 5,
       "authorities": ["0x70ad1a5fba52e27173d23ad87ad97c9bbe249abf", "0xafe443af9d1504de4c2d486356c421c160fdd7b1"]
