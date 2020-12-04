@@ -181,14 +181,14 @@ In state_transition.go, need to add a new method for calling Call method of evm.
 	}
 	```
 
-I introduced this method because we donot need to satisfy these following rules -
-	1. the nonce of the message caller is correct
-	2. caller has enough balance to cover transaction fee(gaslimit * gasprice)
-	3. the amount of gas required is available in the block
-	4. the purchased gas is enough to cover intrinsic usage
-	5. there is no overflow when calculating intrinsic gas
-	6. caller has enough balance to cover asset transfer for **topmost** call
+I introduced this method because we do not need to satisfy these following rules -
+1. the nonce of the message caller is correct
+2. caller has enough balance to cover transaction fee(gaslimit * gasprice)
+3. the amount of gas required is available in the block
+4. the purchased gas is enough to cover intrinsic usage
+5. there is no overflow when calculating intrinsic gas
+6. caller has enough balance to cover asset transfer for **topmost** call
 
-For skipping these checkings, i introduced this method for system call. 
+For skipping these checks, i introduced this `TransitionDBForSystemCall` method for system call. 
 
 [NB]-I have followed the validator set implementation of OpenEthereum.
