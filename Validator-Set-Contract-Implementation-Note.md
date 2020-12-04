@@ -1,10 +1,11 @@
 ## Implementation Notes
-For implementing validator set contract in geth AuRa, i have introduced a new sub-package, `validatorset` under `consensus` package. In `validatorset` package, there are 5 go files - 
-	1. contract.go
-	2. multi.go
-	3. safe_contract.go
-	4. simple_list.go
-	5. validator_set.go
+For implementing validator set contract in geth AuRa, i have introduced a new sub-package, `validatorset` under `consensus` package. In `validatorset` package, there are 5 go files -
+	
+1. contract.go
+2. multi.go
+3. safe_contract.go
+4. simple_list.go
+5. validator_set.go
 
 ### Responsibilities of these files -
 	a. simple_list.go file is responsible for maintaining static validator list.
@@ -37,13 +38,13 @@ type ValidatorSet interface {
 
 In `ValidatorSet` interface, there are 4 unimplemented methods -
 
-`SignalToChange` method is called with respected `ValidatorSet` instance like if current validatorSet is simpleList which is nothing but a static validator list then the `SignalToChange` method of simpleList validatorSet do nothing. If current validatorSet is safeContract then it parse the receipts from processed block and check for any changes in validator of validator set contract and return new set of validator.
+1. `SignalToChange` method is called with respected `ValidatorSet` instance like if current validatorSet is simpleList which is nothing but a static validator list then the `SignalToChange` method of simpleList validatorSet do nothing. If current validatorSet is safeContract then it parse the receipts from processed block and check for any changes in validator of validator set contract and return new set of validator.
 
-`FinalizeChange` is responsible for callilng fanilizeChange method of validator set contract.
+2. `FinalizeChange` is responsible for callilng fanilizeChange method of validator set contract.
 
-`GetValidatorsByCaller` is responsible for calling current validator set.
+3. `GetValidatorsByCaller` is responsible for calling current validator set.
 
-`PrepareBackend` is reponsible for preparing simulated backend for interacting with validator set contract.
+4. `PrepareBackend` is reponsible for preparing simulated backend for interacting with validator set contract.
 
 
 ### How to integrate validator set with AuRa consensus engine
